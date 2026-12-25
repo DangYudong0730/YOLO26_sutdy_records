@@ -1,0 +1,19 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "continue.enableTabAutocomplete": true,
+  "diffEditor.renderSideBySide": true,
+  "scm.diffDecorations": "all",
+  "scm.diffDecorationsGutterAction": "diff",
+  "scm.diffDecorationsGutterVisibility": "always",
+  "workbench.colorCustomizations": {
+    "editorGutter.addedBackground": "#22c55e",
+    "editorGutter.modifiedBackground": "#3b82f6",
+    "editorGutter.deletedBackground": "#ef4444",
+    "editorOverviewRuler.addedForeground": "#22c55e",
+    "editorOverviewRuler.modifiedForeground": "#3b82f6",
+    "editorOverviewRuler.deletedForeground": "#ef4444",
+    "gitDecoration.addedResourceForeground": "#22c55e",
+    "gitDecoration.modifiedResourceForeground": "#3b82f6"
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:system"
+}

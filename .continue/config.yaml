@@ -1,0 +1,45 @@
+name: GPT Code Assistant
+version: 1.0.0
+schema: v1
+
+models:
+  - name: GPT-6.1 Sol Autocomplete
+    provider: openai
+    model: gpt-6.1-sol
+    apiBase: "https://max2.jojocode.com/v1"
+    apiKey: ${{ secrets.OPENAI_API_KEY }}
+    useResponsesApi: true
+    requestOptions:
+      headers:
+        x-openai-actor-authorization: "local-image-extension"
+    roles:
+      - autocomplete
+    defaultCompletionOptions:
+      temperature: 0
+      maxTokens: 256
+    autocompleteOptions:
+      debounceDelay: 250
+      maxPromptTokens: 2048
+      onlyMyCode: true
+      useCache: true
+      useImports: true
+      useRecentlyEdited: true
+      useRecentlyOpened: true
+
+  - name: GPT-6.1 Sol Chat and Edit
+    provider: openai
+    model: gpt-6.1-sol
+    apiBase: "https://max2.jojocode.com/v1"
+    apiKey: ${{ secrets.OPENAI_API_KEY }}
+    useResponsesApi: true
+    requestOptions:
+      headers:
+        x-openai-actor-authorization: "local-image-extension"
+    roles:
+      - chat
+      - edit
+      - apply
+      - summarize
+    defaultCompletionOptions:
+      temperature: 0.2
+      maxTokens: 2048
