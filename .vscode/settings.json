@@ -2,6 +2,13 @@
   "editor.inlineSuggest.enabled": true,
   "continue.enableTabAutocomplete": true,
   "diffEditor.renderSideBySide": true,
+  "git.enableSmartCommit": true,
+  "git.postCommitCommand": "push",
+  "git.showActionButton": {
+    "commit": true,
+    "publish": true,
+    "sync": true
+  },
   "scm.diffDecorations": "all",
   "scm.diffDecorationsGutterAction": "diff",
   "scm.diffDecorationsGutterVisibility": "always",

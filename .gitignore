@@ -1,1 +1,8 @@
 .continue/.env
+
+# 本地环境变量和 Python 缓存
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
