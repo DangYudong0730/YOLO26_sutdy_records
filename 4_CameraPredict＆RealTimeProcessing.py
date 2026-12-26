@@ -83,6 +83,5 @@ def main() -> None:
     run_predict_api(source)
     # run_opencv_loop(source)
 
-
 if __name__ == "__main__":
     main()
