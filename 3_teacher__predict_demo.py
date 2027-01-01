@@ -87,7 +87,8 @@ def main() -> None:
     # predict_video(model, "video.mp4")
 
     # 4) 文件夹批量（准备好 images/ 后取消注释）
-    predict_folder(model, "images")
+    # predict_folder(model, "images")
+    predict_one_image(model, "bus.jpg", conf=0.5, tag="demo")
 
 
 if __name__ == "__main__":

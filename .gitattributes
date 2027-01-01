@@ -1,0 +1,13 @@
+/runs/pose/10__视频姿态估计_pose.mp4 filter=lfs diff=lfs merge=lfs -text
+/学习记录/10__视频姿态估计_pose.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第13讲[[:space:]]模型导出[[:space:]]配套源码.zip filter=lfs diff=lfs merge=lfs -text
+/课程资料/第2讲[[:space:]]YOLO26[[:space:]]Hello[[:space:]]World项目搭建.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第3讲[[:space:]]YOLO26模型架构解析.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第4讲[[:space:]]YOLO26图片与视频推理[[:space:]]配套源码.zip filter=lfs diff=lfs merge=lfs -text
+/课程资料/第4讲[[:space:]]YOLO26图片与视频推理.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第5讲[[:space:]]YOLO26摄像头与实时检测[[:space:]][[:space:]]配套源码.zip filter=lfs diff=lfs merge=lfs -text
+/课程资料/第5讲[[:space:]]YOLO26摄像头与实时检测.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第6讲[[:space:]]YOLO26数据集与标注[[:space:]]配套源码.zip filter=lfs diff=lfs merge=lfs -text
+/课程资料/第6讲[[:space:]]YOLO26数据集与标注.mp4 filter=lfs diff=lfs merge=lfs -text
+/课程资料/第7讲[[:space:]]训练自己的[[:space:]]YOLO26[[:space:]]模型[[:space:]]配套源码.zip filter=lfs diff=lfs merge=lfs -text
+/课程资料/第7讲[[:space:]]训练自己的[[:space:]]YOLO26[[:space:]]模型.mp4 filter=lfs diff=lfs merge=lfs -text
